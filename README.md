@@ -1,19 +1,12 @@
-# Industrial Monitoring System
+# industrial-monitoring-system
 
-A full-stack application to monitor industrial production KPIs such as grade, recovery, and yield.
+Industrial monitoring system project.
 
-## Features
+## Project Structure
 
-* Track production performance
-* Visualize KPIs with charts
-* Detect anomalies in data
-
-## Tech Stack
-
-* Backend: Node.js / PHP
-* Frontend: React / Vue
-* Database: MySQL / PostgreSQL
-
-## Purpose
-
-This project simulates real-world industrial monitoring systems used in mining operations.
+```
+/
+├── backend/    # Backend source code and services
+├── frontend/   # Frontend source code and UI
+└── README.md   # Project documentation
+```
